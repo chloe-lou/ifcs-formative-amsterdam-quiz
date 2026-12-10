@@ -15,9 +15,9 @@ Welcome to my terminal based quiz, created to demonstrate the python functions a
 
 <img width="322" height="21" alt="image" src="https://github.com/user-attachments/assets/d74b0153-d20e-45fb-9cfd-0217b28be885" />
 
-- When you have completed all 4 questions, the quiz will calculate a percentage score out of 100 for you. 
+- When you have completed all 4 questions, the quiz will calculate a percentage score out of 100 for you.
 
-### ✍️ Author
+## ✍️ Author
 
 I'm [Chloe](https://github.com/chloe-lou) and I am in my first year of the Northeastern University Data Science Apprenticeship. I have worked for Skydance (formerly Paramount, Viacom) for 12+ years in various Business Intelligence roles, gathering all technical knowledge on the job. I am looking forward to developing a deeper technical foundation and qualification in Data Science. 
 
