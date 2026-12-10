@@ -6,8 +6,16 @@ Welcome to my terminal based quiz, created to demonstrate the python functions a
 
 ## 🚀 Usage instructions
 
+- To play this quiz simply answer A or B into the terminal directly and press enter.
+- If you have answered correctly you will receive a message in the terminal congratulating you, such as:
 
+<img width="106" height="21" alt="image" src="https://github.com/user-attachments/assets/64f1d8be-02ad-473b-83cd-2428ff753ad8" />
 
+- If you have answered incorrectly you will receive a message in the terminal letting you know that it was incorrect and what the correct answer was, such as:
+
+<img width="322" height="21" alt="image" src="https://github.com/user-attachments/assets/d74b0153-d20e-45fb-9cfd-0217b28be885" />
+
+- When you have completed all 4 questions, the quiz will calculate a percentage score out of 100 for you. 
 
 ### ✍️ Author
 
