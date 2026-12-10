@@ -18,7 +18,9 @@ If you have answered incorrectly you will receive a message in the terminal lett
 
 <img width="322" height="21" alt="image" src="https://github.com/user-attachments/assets/d74b0153-d20e-45fb-9cfd-0217b28be885" />
 
-When you have completed all 4 questions, the quiz will calculate a percentage score out of 100 for you. Congratulations, you have completed the quiz!
+When you have completed all 4 questions, the quiz will calculate a percentage score out of 100 for you. 
+
+Congratulations, you have completed the quiz! 🎉
 
 
 ## ✍️ Author
