@@ -4,6 +4,14 @@ Want to test you knowledge of some well known facts about the city of Amsterdam?
 
 Welcome to my terminal based quiz, created to demonstrate the python functions and modular programming i have been learning during the Intensive Foundations of Computer Science module. 
 
+## 💻 Functions
+
+| Function Name | Description |
+| --- | --- |
+| ask_questions | Creates questions to be asked. |
+| check_answers | Checks if answers are correct with an if else. |
+| calculate_percentage | Calculates the percentage score out of 100. |
+
 ## ▶️ Usage instructions
 
 To play this quiz follow the below instructions:
