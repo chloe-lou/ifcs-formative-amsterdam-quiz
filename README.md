@@ -27,3 +27,7 @@ Congratulations, you have completed the quiz! 🎉
 
 I'm [Chloe](https://github.com/chloe-lou) and I am in my first year of the Northeastern University Data Science Apprenticeship. I have worked for Skydance (formerly Paramount, Viacom) for 12+ years in various Business Intelligence roles, gathering all technical knowledge on the job. I am looking forward to developing a deeper technical foundation and a qualification in Data Science. 
 
+
+## 💭 Feedback
+
+Please provide me with your feedback. As a complete novice to Python and github, i welcome all feedback and constructive criticism, please help me to improve in the discussion ‪‪❤︎
