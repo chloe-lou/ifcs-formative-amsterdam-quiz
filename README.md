@@ -40,6 +40,8 @@ A terminal quiz that tests your knowledge of Amsterdam. I created it to demonstr
 
 <img width="186" height="21" alt="image" src="https://github.com/user-attachments/assets/a74a53ed-1b49-42c2-b2fa-48e5b8c10617" />
 
+---
+
 # 💻 Technical Documentation
 
 ## Requirements
@@ -69,6 +71,7 @@ Python 3.6 or later.
 
 I'm [Chloe](https://github.com/chloe-lou) and I am in my first year of the Northeastern University Data Science Apprenticeship. I have worked for Skydance (formerly Paramount, Viacom) for 12+ years in various Business Intelligence roles, gathering all technical knowledge on the job. I am looking forward to developing a deeper technical foundation and a qualification in Data Science. 
 
+---
 
 # 💭 Feedback
 
