@@ -34,7 +34,7 @@ A terminal quiz that tests your knowledge of Amsterdam. I created it to demonstr
 
 *Figure 4: Message shown for invalid input*
 
-<img width="436" height="21" alt="image" src="https://github.com/user-attachments/assets/613ef9cc-381a-45b9-b632-82770d6535cf" />
+<img width="444" height="152" alt="image" src="https://github.com/user-attachments/assets/3b875e0e-21a3-4de6-a603-76153fdcf78a" />
 
 *Figure 5: Final score*
 
