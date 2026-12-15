@@ -1,6 +1,6 @@
 # 🌷How well do you know Amsterdam? 🌷
 
-A terminal quiz that tests your knowledge of Amsterdam. I creates it to demonstrate the python functions and modular programming i have been learning in the Intensive Foundations of Computer Science module. 
+A terminal quiz that tests your knowledge of Amsterdam. I created it to demonstrate the python functions and modular programming i have been learning in the Intensive Foundations of Computer Science module. 
 
 ---
 
