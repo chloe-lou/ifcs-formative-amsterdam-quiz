@@ -8,7 +8,7 @@ A terminal quiz that tests your knowledge of Amsterdam. I created it to demonstr
 
 ## What you need
 
-- A computer with **Python 3.6 or later** installed. If you don't have it, download it from [python.org/downloads](https://www.python.org/downloads/) and follow the installer.
+- A computer with **Python 3.9 or later** installed. If you don't have it, download it from [python.org/downloads](https://www.python.org/downloads/) and follow the installer.
 - Nothing else. The quiz uses no extra libraries.
 
 ## Playing the quiz
@@ -45,7 +45,7 @@ A terminal quiz that tests your knowledge of Amsterdam. I created it to demonstr
 # 💻 Technical Documentation
 
 ## Requirements
-Python 3.6 or later. 
+Python 3.9 or later. 
 
 ## Code structure
 
